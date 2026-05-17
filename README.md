@@ -66,8 +66,3 @@ cd scripts
 ├── requirements.txt # Dependencias de Python
 └── README.md
 ```
-
-## Notas
-
-- No se recomienda subir la carpeta `venv/` al repositorio.
-- Si el entorno virtual deja de funcionar en otra máquina, bórralo y créalo otra vez con los pasos de instalación.
